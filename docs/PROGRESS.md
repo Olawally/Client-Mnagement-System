@@ -4,11 +4,32 @@ Last updated: 2026-12-12
 
 ## Current status
 
-**Stage:** Requirements handoff / pre-implementation  
+**Stage:** M0 — production-first intake  
 **Implementation:** Not started  
 **Git repository:** Initial requirements commit pushed to the public GitHub `main` branch
+**Product decisions:** Core PRD assumptions confirmed; free-tier-only unless costs are approved
 
 ## Progress log
+
+### 2026-12-12 — Core product assumptions confirmed
+
+- Confirmed the PRD defaults: name is the only required client field; client deletion is permanent with dependent data; same-email duplicates are blocked and name/company matches warn; email/password sign-in and the stated dashboard metrics are in scope.
+- Confirmed fixed client statuses: Lead, Active, and Inactive, with Lead as the default.
+- Confirmed email confirmation is required before production access.
+- Included secure self-service account and data deletion in the MVP; its privileged server-side implementation still needs to be specified and reviewed.
+- Confirmed free tiers only unless a cost is explicitly approved.
+- Confirmed Supabase and Vercel accounts exist; neither project has been created yet. No credentials have been requested or collected.
+
+### 2026-12-12 — Project plan created
+
+- Added `docs/PROJECT_PLAN.md` with the confirmed MVP scope, acceptance criteria, milestones, risks, environment status, and remaining technical decisions.
+- Supabase project creation remains a user-controlled dashboard step. Vercel project setup is deferred until the app scaffold is ready to import.
+
+### 2026-12-12 — M0 intake started
+
+- Re-inspected the local project repository: it is clean and contains only the requirement documents, this progress log, and `.gitignore`.
+- Confirmed the repository is linked to the supplied GitHub remote; no application code or migrations exist yet.
+- Began collecting the remaining product decisions and production setup status. No secrets or credentials requested.
 
 ### 2026-12-12 — Initial requirements commit pushed
 
@@ -29,10 +50,10 @@ Last updated: 2026-12-12
 
 ## Open items before implementation
 
-- Review and confirm the assumptions and open questions marked in the BRD, PRD, and SRD.
-- Complete the production-first intake and agree on the repository and GitHub setup.
-- Resolve the activity-trigger permissions design and other SRD implementation questions before building the database security model.
-- Create the project plan and remaining required documentation as work progresses.
+- Create the Supabase project through the user's dashboard; then configure local values without sharing credentials in chat.
+- Resolve the activity-trigger permissions design and safely implement the approved self-service account deletion before building the database security model.
+- Choose a database integration-test setup; Docker is not currently available in the local environment.
+- Complete the remaining required documentation as work progresses.
 
 ## Next milestone
 
