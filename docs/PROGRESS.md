@@ -6,17 +6,18 @@ Last updated: 2026-12-12
 
 **Stage:** Requirements handoff / pre-implementation  
 **Implementation:** Not started  
-**Git repository:** Initialized locally and linked to GitHub; initial files staged but not committed or published
+**Git repository:** Initial requirements commit pushed to the public GitHub `main` branch
 
 ## Progress log
 
-### 2026-12-12 — Git repository prepared
+### 2026-12-12 — Initial requirements commit pushed
 
 - Initialized a Git repository in the project folder.
 - Added a `.gitignore` for local environment files, dependencies, build output, and deployment tooling.
 - Added the provided GitHub repository as `origin`; it is public and was confirmed empty.
-- Staged the requirement documents, progress log, and `.gitignore`.
-- No commit has been created and nothing has been pushed. The initial commit is waiting for Git author identity configuration.
+- Committed the requirement documents, progress log, and `.gitignore` as `02c63bd`.
+- Pushed the initial commit to the GitHub `main` branch.
+- The local `master` branch tracks `origin/main`.
 
 ### 2026-12-12 — Requirements documents added
 
@@ -35,4 +36,4 @@ Last updated: 2026-12-12
 
 ## Next milestone
 
-**M0 — Intake and setup:** configure Git author identity and create the initial commit, confirm requirement decisions and account/setup status, then proceed with implementation planning.
+**M0 — Intake and setup:** confirm requirement decisions and account/setup status, create the project plan, and complete production-first intake before implementation.
