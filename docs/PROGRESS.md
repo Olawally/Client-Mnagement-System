@@ -5,20 +5,28 @@ Last updated: 2026-12-12
 ## Current status
 
 **Stage:** M0 — production-first intake  
-**Implementation:** Not started  
+**Implementation:** M1 foundation implemented; Supabase migration and RLS policies applied
 **Git repository:** Initial requirements commit pushed to the public GitHub `main` branch
 **Product decisions:** Core PRD assumptions confirmed; free-tier-only unless costs are approved
 
 ## Progress log
+
+### 2026-12-14 — M1 foundation implemented
+
+- Scaffolded the Next.js application and installed Supabase SSR packages.
+- Added browser and server Supabase clients, auth callback, sign-in, sign-up, password reset, sign-out, and protected dashboard routing.
+- Applied migration `20261214000001_m1_foundation.sql` to the `Client-Management System` Supabase project.
+- Added the `clients` table and row-level security policies restricting access to the owning authenticated user.
+- Added a local environment template and copied the local environment configuration into the repository.
 
 ### 2026-12-12 — Core product assumptions confirmed
 
 - Confirmed the PRD defaults: name is the only required client field; client deletion is permanent with dependent data; same-email duplicates are blocked and name/company matches warn; email/password sign-in and the stated dashboard metrics are in scope.
 - Confirmed fixed client statuses: Lead, Active, and Inactive, with Lead as the default.
 - Confirmed email confirmation is required before production access.
-- Included secure self-service account and data deletion in the MVP; its privileged server-side implementation still needs to be specified and reviewed.
+- Social sign-in, archive/delete alternatives, and self-service account deletion remain out of the first version.
 - Confirmed free tiers only unless a cost is explicitly approved.
-- Confirmed Supabase and Vercel accounts exist; neither project has been created yet. No credentials have been requested or collected.
+- Confirmed the Supabase and Vercel accounts exist. The owner created the `Client Management System` Supabase project. No credentials have been requested or collected.
 
 ### 2026-12-12 — Project plan created
 
@@ -50,9 +58,9 @@ Last updated: 2026-12-12
 
 ## Open items before implementation
 
-- Create the Supabase project through the user's dashboard; then configure local values without sharing credentials in chat.
-- Resolve the activity-trigger permissions design and safely implement the approved self-service account deletion before building the database security model.
-- Choose a database integration-test setup; Docker is not currently available in the local environment.
+- Configure local Supabase values without sharing credentials in chat.
+- Resolve the activity-trigger permissions design before building the database security model.
+- Docker is not installed despite the earlier preference. Verify Docker Desktop or choose a separate hosted test database before integration testing.
 - Complete the remaining required documentation as work progresses.
 
 ## Next milestone
