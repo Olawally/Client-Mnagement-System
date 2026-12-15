@@ -5,7 +5,7 @@ Last updated: 2026-12-12
 ## Current status
 
 **Stage:** M0 — production-first intake  
-**Implementation:** M1 foundation implemented; Supabase migration and RLS policies applied
+**Implementation:** M2 client CRUD implemented; database constraints applied
 **Git repository:** Initial requirements commit pushed to the public GitHub `main` branch
 **Product decisions:** Core PRD assumptions confirmed; free-tier-only unless costs are approved
 
@@ -18,6 +18,15 @@ Last updated: 2026-12-12
 - Applied migration `20261214000001_m1_foundation.sql` to the `Client-Management System` Supabase project.
 - Added the `clients` table and row-level security policies restricting access to the owning authenticated user.
 - Added a local environment template and copied the local environment configuration into the repository.
+
+### 2026-12-15 — M2 client core implemented
+
+- Added client list, create, detail/edit, and permanent-delete pages.
+- Added validated server actions for create, update, and delete.
+- Added per-user case-insensitive email uniqueness and automatic `updated_at` maintenance.
+- Added duplicate name/company warnings with explicit override.
+- Added four focused validation tests.
+- Confirmed lint, TypeScript, tests, and production build pass.
 
 ### 2026-12-12 — Core product assumptions confirmed
 

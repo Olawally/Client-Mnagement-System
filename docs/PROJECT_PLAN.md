@@ -60,7 +60,7 @@ Team collaboration, invoicing, payments, billing, email/inbox integration, socia
 |---|---|---|---|
 | M0: Intake and setup | Confirm scope, inspect repository, record account/service status, create this plan, prepare Git workflow | Supabase project created by owner; technical open questions resolved before affected implementation | In progress |
 | M1: Foundation | Scaffold Next.js App Router, TypeScript, Tailwind, test tooling, authentication, migrations, RLS, and protected routes | Authentication works; cross-user isolation tests pass | Not started |
-| M2: Client core | Client CRUD, server validation, deletion confirmation, and duplicate handling | Validation and duplicate tests pass | Not started |
+| M2: Client core | Client CRUD, server validation, deletion confirmation, and duplicate handling | Validation and duplicate tests pass | Complete |
 | M3: Context | Notes, tags, status, and activity history | Each supported activity event is verified | Not started |
 | M4: Findability | Search, combined filters, sorting, URL state, and pagination | Combined controls and pagination tests pass | Not started |
 | M5: Insight | Dashboard metrics and count-to-filtered-list navigation | Dashboard aggregates match database/list results | Not started |

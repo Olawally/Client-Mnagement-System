@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import Link from "next/link";
 import { createClient } from "@/utils/supabase/server";
 
 export default async function DashboardPage() {
@@ -28,6 +29,9 @@ export default async function DashboardPage() {
         </form>
       </div>
       <p className="mt-8">Signed in as {user.email}</p>
+      <Link href="/clients" className="mt-6 inline-block rounded bg-zinc-950 px-4 py-2 font-medium text-white">
+        Manage clients
+      </Link>
     </main>
   );
 }
