@@ -5,7 +5,7 @@ Last updated: 2026-12-12
 ## Current status
 
 **Stage:** M0 — production-first intake  
-**Implementation:** M2 client CRUD implemented; database constraints applied
+**Implementation:** M3 notes, tags, and activity history implemented
 **Git repository:** Initial requirements commit pushed to the public GitHub `main` branch
 **Product decisions:** Core PRD assumptions confirmed; free-tier-only unless costs are approved
 
@@ -27,6 +27,16 @@ Last updated: 2026-12-12
 - Added duplicate name/company warnings with explicit override.
 - Added four focused validation tests.
 - Confirmed lint, TypeScript, tests, and production build pass.
+
+### 2026-12-15 — M3 context implemented
+
+- Added owned client notes with create, edit, and delete actions.
+- Added reusable per-user tags with assignment and removal.
+- Added append-only client activity with database triggers.
+- Added RLS policies for notes, tags, assignments, and activity.
+- Added trigger ownership checks and removed direct activity write privileges.
+- Applied migration `20261215000002_m3_context.sql` to the production Supabase project.
+- Confirmed migration history, lint, tests, and production build pass.
 
 ### 2026-12-12 — Core product assumptions confirmed
 
